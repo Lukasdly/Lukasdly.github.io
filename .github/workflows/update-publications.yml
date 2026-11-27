@@ -1,0 +1,49 @@
+name: Update Publications from ORCID & HAL
+
+on:
+  schedule:
+    # Every Monday at 08:00 UTC
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-publications:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run publication updater
+        run: python scripts/update_publications.py
+
+      - name: Create Pull Request if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet index.html; then
+            echo "No changes to index.html"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="auto/update-publications"
+          git checkout -B "$BRANCH"
+          git add index.html
+          git commit -m "chore: update publications from ORCID and HAL"
+          git push --force-with-lease origin "$BRANCH"
+          if ! gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number' | grep -q .; then
+            gh pr create \
+              --title "Update publications from ORCID & HAL" \
+              --body "Automated update of \`#research\` in \`index.html\` (priority: **arXiv → HAL → Official Open Access**)." \
+              --base main \
+              --head "$BRANCH"
+          fi
