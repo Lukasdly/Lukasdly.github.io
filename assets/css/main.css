@@ -1871,3 +1871,30 @@ body:not(.is-article-visible) #footer {
 		height: 40px;
 	}
 }
+
+/* Minimalist monochrome SVG icons for subsection headings */
+
+.section-heading {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+.section-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	color: rgba(255, 255, 255, 0.65);
+}
+
+.section-icon svg {
+	width: 1.1rem;
+	height: 1.1rem;
+	stroke: currentColor;
+	fill: none;
+	stroke-width: 1.6;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	display: block;
+}

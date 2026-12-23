@@ -1,22 +1,25 @@
 <!DOCTYPE HTML>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 
-        <title>Lukas Delaye - PhD Student in astrophysics</title>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 
-        <meta name="description" content="Personal website of Lukas Delaye, PhD student in Astrophysics at Paris Observatory. Research focused on direct imaging of exoplanets." />
-        <meta property="og:title" content="Lukas Delaye - Astrophysics PhD Student" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://lukasdly.github.io/" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:locale:alternate" content="fr_FR" />
-        <meta property="og:description" content="Personal website of Lukas Delaye, PhD student in Astrophysics at Paris Observatory. Research focused on direct imaging of exoplanets." />
-        <meta property="og:image" content="https://lukasdly.github.io/images/lukas_delaye_profile.png" />
-        <meta property="og:image:alt" content="Photo of Lukas Delaye, Astrophysics PhD Student" />
+    <title>Lukas Delaye - PhD Student in astrophysics</title>
 
-        <script type="application/ld+json">
+    <meta name="description"
+        content="Personal website of Lukas Delaye, PhD student in Astrophysics at Paris Observatory. Research focused on direct imaging of exoplanets." />
+    <meta property="og:title" content="Lukas Delaye - Astrophysics PhD Student" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lukasdly.github.io/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:description"
+        content="Personal website of Lukas Delaye, PhD student in Astrophysics at Paris Observatory. Research focused on direct imaging of exoplanets." />
+    <meta property="og:image" content="https://lukasdly.github.io/images/lukas_delaye_profile.png" />
+    <meta property="og:image:alt" content="Photo of Lukas Delaye, Astrophysics PhD Student" />
+
+    <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@type": "Person",
@@ -50,385 +53,649 @@
         }
         </script>
 
-        <link rel="stylesheet" href="assets/css/main.css" />
-        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
 
-        <script>
-            MathJax = {
-                tex: {
-                    inlineMath: [['$', '$'], ['\\(', '\\)']]
-                }
-            };
-        </script>
-        <script id="MathJax-script" async
-            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
-        </script>
-        <style>
-            #header nav ul {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
             }
-            #header nav ul li {
-                flex: 0 0 auto;
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+    </script>
+    <style>
+        #header nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        #header nav ul li {
+            flex: 0 0 auto;
+        }
+
+        body:not(.is-article-visible) {
+            overflow-y: auto !important;
+        }
+
+        body:not(.is-article-visible) #wrapper {
+            display: flex !important;
+            flex-direction: column !important;
+            min-height: calc(100vh - 4rem) !important;
+            height: auto !important;
+            padding: 2rem 0 !important;
+            justify-content: center !important;
+        }
+
+        body:not(.is-article-visible) #footer {
+            position: relative !important;
+            bottom: auto !important;
+            margin-top: 2rem !important;
+        }
+
+        .header-profile {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            text-align: left !important;
+        }
+
+        .header-text {
+            text-align: left !important;
+        }
+
+        .header-text h1 {
+            margin: 0;
+            line-height: 1.15;
+            text-align: left !important;
+        }
+
+        .header-text p {
+            margin: 0.35rem 0 0 0;
+            padding-left: 2px;
+            line-height: 1.3;
+            text-align: left !important;
+        }
+
+        .header-photo {
+            width: 115px;
+            height: 115px;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            flex-shrink: 0;
+        }
+
+        @media screen and (max-width: 736px) {
+            #header .content .inner {
+                padding: 2.25rem 1.5rem;
             }
-            body:not(.is-article-visible) {
-                overflow-y: auto !important;
-            }
-            body:not(.is-article-visible) #wrapper {
-                display: flex !important;
-                flex-direction: column !important;
-                min-height: calc(100vh - 4rem) !important;
-                height: auto !important;
-                padding: 2rem 0 !important;
-                justify-content: center !important;
-            }
-            body:not(.is-article-visible) #footer {
-                position: relative !important;
-                bottom: auto !important;
-                margin-top: 2rem !important;
-            }
+
             .header-profile {
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                gap: 2rem;
-                text-align: left !important;
+                gap: 1.25rem;
             }
+
+            .header-photo {
+                width: 90px;
+                height: 90px;
+            }
+
+            .header-text p {
+                padding-left: 2px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .header-profile {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: center;
+            }
+
             .header-text {
                 text-align: left !important;
             }
-            .header-text h1 {
-                margin: 0;
-                line-height: 1.15;
-                text-align: left !important;
-            }
+
+            .header-text h1,
             .header-text p {
-                margin: 0.35rem 0 0 0;
-                padding-left: 2px;
-                line-height: 1.3;
                 text-align: left !important;
             }
+
             .header-photo {
-                width: 115px;
-                height: 115px;
-                aspect-ratio: 1 / 1;
-                object-fit: cover;
-                border-radius: 50%;
-                border: 2px solid rgba(255, 255, 255, 0.4);
-                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
-                flex-shrink: 0;
+                width: 90px;
+                height: 90px;
             }
-            @media screen and (max-width: 736px) {
-                #header .content .inner {
-                    padding: 2.25rem 1.5rem;
-                }
-                .header-profile {
-                    gap: 1.25rem;
-                }
-                .header-photo {
-                    width: 90px;
-                    height: 90px;
-                }
-                .header-text p {
-                    padding-left: 2px;
-                }
-            }
-            @media screen and (max-width: 480px) {
-                .header-profile {
-                    flex-direction: column;
-                    gap: 1rem;
-                    align-items: center;
-                }
-                .header-text {
-                    text-align: left !important;
-                }
-                .header-text h1,
-                .header-text p {
-                    text-align: left !important;
-                }
-                .header-photo {
-                    width: 90px;
-                    height: 90px;
-                }
-            }
-        </style>
-    </head>
-    <body class="is-preload">
+        }
+    </style>
+</head>
 
-        <div id="wrapper">
+<body class="is-preload">
 
-            <header id="header">
-                <div class="logo">
-                    <span class="icon solid fa-globe"></span>
-                </div>
-                <div class="content">
-                    <div class="inner">
-                        <div class="header-profile">
-                            <div class="header-text">
-                                <h1>Lukas Delaye</h1>
-                                <p>PhD student in astrophysics</p>
-                            </div>
-                            <img src="images/lukas_delaye_profile.png" alt="Lukas Delaye profile photo" class="header-photo" />
+    <div id="wrapper">
+
+        <header id="header">
+            <div class="logo">
+                <span class="icon solid fa-globe"></span>
+            </div>
+            <div class="content">
+                <div class="inner">
+                    <div class="header-profile">
+                        <div class="header-text">
+                            <h1>Lukas Delaye</h1>
+                            <p>PhD student in astrophysics</p>
                         </div>
+                        <img src="images/lukas_delaye_profile.png" alt="Lukas Delaye profile photo"
+                            class="header-photo" />
                     </div>
                 </div>
-                <nav>
-                    <ul>
-                        <li><a href="#intro">About</a></li>
-                        <li><a href="CV_ENG.pdf" target="_blank">CV</a></li>
-                        <li><a href="#research">Research</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </nav>
-            </header>
-
-            <div id="main">
-
-                <article id="intro">
-                    <h2 class="major">About</h2>
-
-                    <p>I graduated from the Magistère de Physique Fondamentale d'Orsay (Master's degree in Fundamental Physics) and am certified to teach Physics and Chemistry (with a focus on Physics). I completed my education with a Master's degree in Astrophysics. I am currently working on my thesis at LIRA (Paris Observatory), where my research focuses on the development of direct imaging of exoplanets for the coronagraphic instrument of the future Roman Space Telescope.</p>
-
-                    <figure class="image main" style="margin-bottom: 2rem;">
-                        <img src="images/54139838275_219c2a90df_k.jpg" alt="Descriptive text of the image for accessibility" />
-                        <figcaption style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
-                            &copy; NASA/Chris Gunn
-                        </figcaption>
-                    </figure>
-
-                    <p>I began my adventure at Paris Observatory with my master's internship, studying Coherence Differential Imaging (CDI) for direct imaging of exoplanets at LIRA. The goal of the internship was to implement and study the CDI technique using codes developed by a LIRA team, in order to optimize it on data from numerical simulations of the VLT/SPHERE instrument and on an optical bench from Meudon: the THD2. This work aims to pave the way for a novel and innovative strategy to be deployed for the next survey of giant exoplanets by direct imaging with SPHERE+.</p>
-
-                    <figure class="image main" style="margin-bottom: 2rem;">
-                        <img src="images/25786478055_720b67958a_k.jpg" alt="Descriptive text of the image for accessibility" />
-                        <figcaption style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
-                            &copy; ESO/Y. Beletsky
-                        </figcaption>
-                    </figure>
-
-                    <p>I am pursuing a PhD at Paris Observatory (2025–2028) working with Johan Mazoyer and Axel Potier on direct imaging with the Roman Space Telescope. The core objective of my thesis is to study and optimize innovative techniques, such as active correction (dark hole) and post-processing correction (Coherence Differential Imaging), applied to the Roman Space Telescope's coronagraph through numerical simulations and laboratory tests on the THD2 test bench. I work closely with several international teams on this project. This telescope will serve as a critical technology demonstrator for the future Habitable Worlds Observatory mission, which ultimately aims to image planets similar to our own Earth.</p>
-
-                    <figure class="image main" style="margin-bottom: 2rem;">
-                        <video autoplay loop muted playsinline aria-label="Roman Coronagraph Instrument dark hole demonstration on Beta Carinae">
-                            <source src="images/roman_DH.mp4" type="video/mp4" />
-                        </video>
-                        <figcaption style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
-                            &copy; NASA, JPL-Caltech, STScI — Roman Coronagraph Instrument
-                        </figcaption>
-                    </figure>
-                </article>
-
-                <div class="logos-container">
-                    <img src="images/logo-obs2-original-848f765fe7.png" alt="Observatory logo" class="logo-obs">
-                    <img src="images/ASIDF-Fr2030_logo_ligne_RVB-1.png" alt="Agency logo" class="logo-agency">
-                </div>
-
-                <article id="research">
-                    <h2 class="major">Research</h2>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-book" style="margin-right: 0.5rem; color: rgba(255,255,255,0.6);"></span>
-                            Peer-Reviewed Publications
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.2);">
-                            <!-- AUTO-PUBLICATIONS:peer-reviewed:START -->
-                            <li style="margin-bottom: 1.5rem;">
-                                DIONNET, Z., DJOUADI, Z., <strong>DELAYE, L.</strong>, et al. (2024).<br />
-                                <em>Methylene‐to‐methyl ratio variability in Ryugu samples: Clues to a heterogeneous aqueous alteration.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Meteoritics &amp; Planetary Science, vol. 60, no 2, p. 273-285.</span><br />
-                                <a href="https://doi.org/10.1111/maps.14304" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View publication</a>
-                            </li>
-                            <!-- AUTO-PUBLICATIONS:peer-reviewed:END -->
-                        </ul>
-                    </section>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-file-alt" style="margin-right: 0.5rem; color: rgba(155,89,182,0.6);"></span>
-                            Conference Proceedings
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(155,89,182,0.3);">
-                            <!-- AUTO-PUBLICATIONS:proceedings:START -->
-                            <li style="margin-bottom: 1.5rem;">
-                                <strong>DELAYE, L.</strong>, LAGINJA, I., BAUDOZ, P., et al. (2026).<br />
-                                <em>Enhanced wavefront sensing for the Roman Coronagraph Instrument: Gaussian probes and compact model validation.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes + Instrumentation.</span><br />
-                                <a href="https://arxiv.org/abs/2607.12805" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View proceeding</a>
-                            </li>
-                            <li style="margin-bottom: 1.5rem;">
-                                DIONNET, Z., DJOUADI, Z., BRUNETTO, R., [...], <strong>DELAYE, L.</strong>, et al. (2024).<br />
-                                <em>Spatial heterogeneity of aliphatic compounds and their link with phyllosilicates as a result of aqueous alteration of ryugu samples.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">86th Annual Meeting of the Meteoritical Society.</span><br />
-                                <a href="https://hal.science/hal-04871365" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View proceeding</a>
-                            </li>
-                            <!-- AUTO-PUBLICATIONS:proceedings:END -->
-                        </ul>
-                    </section>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-microphone" style="margin-right: 0.5rem; color: rgba(242,133,64,0.8);"></span>
-                            Oral Presentations
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(242,133,64,0.3);">
-                            <li style="margin-bottom: 1rem;">
-                                <strong>DELAYE, L.</strong> (2026).<br />
-                                <em>The Roman Coronagraph Instrument: paving the technological path toward Earth-like exoplanet detection.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Elbereth — Paris, France.</span><br />
-                                <a href="Slides/Elbereth_DELAYE_Lukas.pdf" target="_blank" class="button small icon solid fa-desktop" style="margin-top: 0.5rem;">View presentation</a>
-                            </li>
-                           <li style="margin-bottom: 1rem;">
-                                <strong>DELAYE, L.</strong> (2026).<br />
-                                <em>The Roman Space Telescope: preparing for the first image of another Earth (in French).</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Festival d'Astronomie de Fleurance — Fleurance, France.</span><br />
-                                <a href="Slides/Diapo_fleurance.pdf" target="_blank" class="button small icon solid fa-desktop" style="margin-top: 0.5rem;">View presentation</a>
-                            </li>
-                        </ul>
-                    </section>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-chalkboard-teacher" style="margin-right: 0.5rem; color: rgba(64,144,242,0.8);"></span>
-                            Conference Posters
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(64,144,242,0.3);">
-                            <!-- AUTO-PUBLICATIONS:posters:START -->
-                            <li style="margin-bottom: 1rem;">
-                                <strong>DELAYE, L.</strong>, POTIER, A., MAZOYER, J., et al. (2026).<br />
-                                <em>Preparing on-sky validation of Gaussian probes for Roman as a preparatory technology demonstration for HWO.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">HWO2026.</span><br />
-                                <a href="https://hal.science/hal-05894360" target="_blank" class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
-                            </li>
-                            <li style="margin-bottom: 1rem;">
-                                <strong>DELAYE, L.</strong>, LAGINJA, I., BAUDOZ, P., et al. (2026).<br />
-                                <em>Enhanced wavefront sensing for the Roman Coronagraph Instrument: Gaussian probes and compact model validation.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes + Instrumentation.</span><br />
-                                <a href="https://hal.science/hal-05690352" target="_blank" class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
-                            </li>
-                            <li style="margin-bottom: 1rem;">
-                                <strong>DELAYE, L.</strong>, POTIER, A., GALICHER, R., et al. (2026).<br />
-                                <em>Simulated parametric study of coherent differential imaging for exoplanet detection with SPHERE.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Spirit of Lyot 6.</span><br />
-                                <a href="https://hal.science/hal-05508281" target="_blank" class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
-                            </li>
-                            <!-- AUTO-PUBLICATIONS:posters:END -->
-                        </ul>
-                    </section>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-users" style="margin-right: 0.5rem; color: rgba(46, 204, 113, 0.8);"></span>
-                            Other Works
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(46, 204, 113, 0.3);">
-                            <!-- AUTO-PUBLICATIONS:other-works:START -->
-                            <li style="margin-bottom: 1.5rem;">
-                                WILKINSON, C., WEHRUNG-MONTPEZAT, J., CHARNAY, B., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>A semi-analytical surrogate model for giant planet evolution: bypassing ordinary differential equation solvers with localised thermodynamics, softplus asymptotes, and B-spline photometry.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Astronomy &amp; Astrophysics.</span><br />
-                                <a href="https://arxiv.org/abs/2608.29421" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View publication</a>
-                            </li>
-                            <li style="margin-bottom: 1.5rem;">
-                                LAU, A., RIGGS, A. J., REDMOND, S. F., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>Simulation tools for realistic high-order wavefront correction with the Roman Coronagraph.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes + Instrumentation.</span><br />
-                                <a href="https://arxiv.org/abs/2608.17831" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View proceeding</a>
-                            </li>
-                            <li style="margin-bottom: 1.5rem;">
-                                MAZOYER, J., MELLADO-TENORIO, M. J., POTIER, A., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>Coherence differential imaging using gradient-boosted decision trees for the direct detection of exoplanets.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes + Instrumentation.</span><br />
-                                <a href="https://arxiv.org/abs/2607.15973" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View proceeding</a>
-                            </li>
-                            <li style="margin-bottom: 1.5rem;">
-                                WILKINSON, C., CHARNAY, B., MAZEVET, S., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>Resolving core-envelope degeneracies in giant planets and sub-Neptunes: Constraining the equivalence in the presence of dilute gradients.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Astronomy &amp; Astrophysics.</span><br />
-                                <a href="https://arxiv.org/abs/2607.16713" target="_blank" class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View publication</a>
-                            </li>
-                            <!-- AUTO-PUBLICATIONS:other-works:END -->
-                        </ul>
-                    </section>
-
-                    <section style="margin-bottom: 2rem;">
-                        <h3>
-                            <span class="icon solid fa-meteor" style="margin-right: 0.5rem; color: rgba(241, 196, 15, 0.8);"></span>
-                            Software & Observations
-                        </h3>
-
-                        <ul style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(241, 196, 15, 0.3);">
-                            <!-- AUTO-PUBLICATIONS:software:START -->
-                            <li style="margin-bottom: 1.5rem;">
-                                POR, E. H., LAGINJA, I., STEIGER, S., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>spacetelescope/catkit2: v0.7.0.</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Zenodo, Research protocol or technique.</span><br />
-                                <a href="https://doi.org/10.5281/zenodo.20843325" target="_blank" class="button small icon solid fa-code" style="margin-top: 0.5rem;">View work</a>
-                            </li>
-                            <li style="margin-bottom: 1.5rem;">
-                                BIRTWHISTLE, P., PETTARIN, E., GREEN, D. W. E., [...], <strong>DELAYE, L.</strong>, et al. (2026).<br />
-                                <em>Comet C/2026 m3 (master).</em><br />
-                                <span style="font-size: 0.85rem; opacity: 0.7;">Minor Planet Electronic Circulars, Research tool.</span><br />
-                                <a href="https://doi.org/10.48377/MPEC/2026-N90" target="_blank" class="button small icon solid fa-external-link-alt" style="margin-top: 0.5rem;">View work</a>
-                            </li>
-                            <!-- AUTO-PUBLICATIONS:software:END -->
-                        </ul>
-                    </section>
-                </article>
-
-                <article id="contact">
-                    <h2 class="major">Contact</h2>
-                    <p>
-                        To contact me :<br />
-                        <strong>Email :</strong> <a href="mailto:lukas.delaye@obspm.fr">lukas.delaye@obspm.fr</a>
-                    </p>
-                    <ul class="icons">
-                        <li>
-                            <a href="mailto:lukas.delaye@obspm.fr" class="icon solid fa-envelope">
-                                <span class="label">Email</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/lukas-delaye-1b19111a9" class="icon brands fa-linkedin-in">
-                                <span class="label">LinkedIn</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/Lukasdly" class="icon brands fa-github">
-                                <span class="label">GitHub</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://orcid.org/0009-0003-6339-4510" class="icon brands fa-orcid">
-                                <span class="label">ORCID</span>
-                            </a>
-                        </li>
-                    </ul>
-                </article>
-
             </div>
+            <nav>
+                <ul>
+                    <li><a href="#intro">About</a></li>
+                    <li><a href="CV_ENG.pdf" target="_blank">CV</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#teaching">Teaching</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div id="main">
+
+            <article id="intro">
+                <h2 class="major">About</h2>
+
+                <p>I graduated from the Magistère de Physique Fondamentale d'Orsay (Master's degree in Fundamental
+                    Physics) and am certified to teach Physics and Chemistry (with a focus on Physics). I completed my
+                    education with a Master's degree in Astrophysics. I am currently working on my thesis at LIRA (Paris
+                    Observatory), where my research focuses on the development of direct imaging of exoplanets for the
+                    coronagraphic instrument of the future Roman Space Telescope.</p>
+
+                <figure class="image main" style="margin-bottom: 2rem;">
+                    <img src="images/54139838275_219c2a90df_k.jpg"
+                        alt="Descriptive text of the image for accessibility" />
+                    <figcaption
+                        style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
+                        &copy; NASA/Chris Gunn
+                    </figcaption>
+                </figure>
+
+                <p>I began my adventure at Paris Observatory with my master's internship, studying Coherence
+                    Differential Imaging (CDI) for direct imaging of exoplanets at LIRA. The goal of the internship was
+                    to implement and study the CDI technique using codes developed by a LIRA team, in order to optimize
+                    it on data from numerical simulations of the VLT/SPHERE instrument and on an optical bench from
+                    Meudon: the THD2. This work aims to pave the way for a novel and innovative strategy to be deployed
+                    for the next survey of giant exoplanets by direct imaging with SPHERE+.</p>
+
+                <figure class="image main" style="margin-bottom: 2rem;">
+                    <img src="images/25786478055_720b67958a_k.jpg"
+                        alt="Descriptive text of the image for accessibility" />
+                    <figcaption
+                        style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
+                        &copy; ESO/Y. Beletsky
+                    </figcaption>
+                </figure>
+
+                <p>I am pursuing a PhD at Paris Observatory (2025–2028) working with Johan Mazoyer and Axel Potier on
+                    direct imaging with the Roman Space Telescope. The core objective of my thesis is to study and
+                    optimize innovative techniques, such as active correction (dark hole) and post-processing correction
+                    (Coherence Differential Imaging), applied to the Roman Space Telescope's coronagraph through
+                    numerical simulations and laboratory tests on the THD2 test bench. I work closely with several
+                    international teams on this project. This telescope will serve as a critical technology demonstrator
+                    for the future Habitable Worlds Observatory mission, which ultimately aims to image planets similar
+                    to our own Earth.</p>
+
+                <figure class="image main" style="margin-bottom: 2rem;">
+                    <video autoplay loop muted playsinline
+                        aria-label="Roman Coronagraph Instrument dark hole demonstration on Beta Carinae">
+                        <source src="images/roman_DH.mp4" type="video/mp4" />
+                    </video>
+                    <figcaption
+                        style="font-size: 0.7rem; text-align: right; opacity: 0.75; font-style: italic; padding-top: 0.5rem;">
+                        &copy; NASA, JPL-Caltech, STScI — Roman Coronagraph Instrument
+                    </figcaption>
+                </figure>
+            </article>
+
+            <div class="logos-container">
+                <img src="images/logo-obs2-original-848f765fe7.png" alt="Observatory logo" class="logo-obs">
+                <img src="images/ASIDF-Fr2030_logo_ligne_RVB-1.png" alt="Agency logo" class="logo-agency">
+            </div>
+
+            <article id="research">
+                <h2 class="major">Research</h2>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-slate" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg>
+                        </span>
+                        Peer-Reviewed Publications
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <!-- AUTO-PUBLICATIONS:peer-reviewed:START -->
+                        <li style="margin-bottom: 1.5rem;">
+                            DIONNET, Z., DJOUADI, Z., <strong>DELAYE, L.</strong>, et al. (2024).<br />
+                            <em>Methylene‐to‐methyl ratio variability in Ryugu samples: Clues to a heterogeneous aqueous
+                                alteration.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Meteoritics &amp; Planetary Science, vol.
+                                60, no 2, p. 273-285.</span><br />
+                            <a href="https://doi.org/10.1111/maps.14304" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                publication</a>
+                        </li>
+                        <!-- AUTO-PUBLICATIONS:peer-reviewed:END -->
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-purple" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                                <path d="M10 9H8" />
+                                <path d="M16 13H8" />
+                                <path d="M16 17H8" />
+                            </svg>
+                        </span>
+                        Conference Proceedings
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <!-- AUTO-PUBLICATIONS:proceedings:START -->
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>DELAYE, L.</strong>, LAGINJA, I., BAUDOZ, P., et al. (2026).<br />
+                            <em>Enhanced wavefront sensing for the Roman Coronagraph Instrument: Gaussian probes and
+                                compact model validation.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes +
+                                Instrumentation.</span><br />
+                            <a href="https://arxiv.org/abs/2607.12805" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                proceeding</a>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            DIONNET, Z., DJOUADI, Z., BRUNETTO, R., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2024).<br />
+                            <em>Spatial heterogeneity of aliphatic compounds and their link with phyllosilicates as a
+                                result of aqueous alteration of ryugu samples.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">86th Annual Meeting of the Meteoritical
+                                Society.</span><br />
+                            <a href="https://hal.science/hal-04871365" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                proceeding</a>
+                        </li>
+                        <!-- AUTO-PUBLICATIONS:proceedings:END -->
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-orange" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                <line x1="12" x2="12" y1="19" y2="22" />
+                            </svg>
+                        </span>
+                        Oral Presentations
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <li style="margin-bottom: 1rem;">
+                            <strong>DELAYE, L.</strong> (2026).<br />
+                            <em>The Roman Coronagraph Instrument: paving the technological path toward Earth-like
+                                exoplanet detection.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Elbereth — Paris, France.</span><br />
+                            <a href="Slides/Elbereth_DELAYE_Lukas.pdf" target="_blank"
+                                class="button small icon solid fa-desktop" style="margin-top: 0.5rem;">View
+                                presentation</a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M2 3h20" />
+                                <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" />
+                                <path d="m7 21 5-5 5 5" />
+                            </svg>
+                        </span>
+                        Conference Posters
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <!-- AUTO-PUBLICATIONS:posters:START -->
+                        <li style="margin-bottom: 1rem;">
+                            <strong>DELAYE, L.</strong>, POTIER, A., MAZOYER, J., et al. (2026).<br />
+                            <em>Preparing on-sky validation of Gaussian probes for Roman as a preparatory technology
+                                demonstration for HWO.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">HWO2026.</span><br />
+                            <a href="https://hal.science/hal-05894360" target="_blank"
+                                class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
+                        </li>
+                        <li style="margin-bottom: 1rem;">
+                            <strong>DELAYE, L.</strong>, LAGINJA, I., BAUDOZ, P., et al. (2026).<br />
+                            <em>Enhanced wavefront sensing for the Roman Coronagraph Instrument: Gaussian probes and
+                                compact model validation.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes +
+                                Instrumentation.</span><br />
+                            <a href="https://hal.science/hal-05690352" target="_blank"
+                                class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
+                        </li>
+                        <li style="margin-bottom: 1rem;">
+                            <strong>DELAYE, L.</strong>, POTIER, A., GALICHER, R., et al. (2026).<br />
+                            <em>Simulated parametric study of coherent differential imaging for exoplanet detection with
+                                SPHERE.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Spirit of Lyot 6.</span><br />
+                            <a href="https://hal.science/hal-05508281" target="_blank"
+                                class="button small icon solid fa-image" style="margin-top: 0.5rem;">View poster</a>
+                        </li>
+                        <!-- AUTO-PUBLICATIONS:posters:END -->
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-green" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </span>
+                        Other Works
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <!-- AUTO-PUBLICATIONS:other-works:START -->
+                        <li style="margin-bottom: 1.5rem;">
+                            WILKINSON, C., WEHRUNG-MONTPEZAT, J., CHARNAY, B., [...], <strong>DELAYE, L.</strong>, et
+                            al. (2026).<br />
+                            <em>A semi-analytical surrogate model for giant planet evolution: bypassing ordinary
+                                differential equation solvers with localised thermodynamics, softplus asymptotes, and
+                                B-spline photometry.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Astronomy &amp; Astrophysics.</span><br />
+                            <a href="https://arxiv.org/abs/2608.29421" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                publication</a>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            LAU, A., RIGGS, A. J., REDMOND, S. F., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2026).<br />
+                            <em>Simulation tools for realistic high-order wavefront correction with the Roman
+                                Coronagraph.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes +
+                                Instrumentation.</span><br />
+                            <a href="https://arxiv.org/abs/2608.17831" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                proceeding</a>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            MAZOYER, J., MELLADO-TENORIO, M. J., POTIER, A., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2026).<br />
+                            <em>Coherence differential imaging using gradient-boosted decision trees for the direct
+                                detection of exoplanets.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">SPIE Astronomical Telescopes +
+                                Instrumentation.</span><br />
+                            <a href="https://arxiv.org/abs/2607.15973" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                proceeding</a>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            WILKINSON, C., CHARNAY, B., MAZEVET, S., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2026).<br />
+                            <em>Resolving core-envelope degeneracies in giant planets and sub-Neptunes: Constraining the
+                                equivalence in the presence of dilute gradients.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Astronomy &amp; Astrophysics.</span><br />
+                            <a href="https://arxiv.org/abs/2607.16713" target="_blank"
+                                class="button small icon solid fa-file-alt" style="margin-top: 0.5rem;">View
+                                publication</a>
+                        </li>
+                        <!-- AUTO-PUBLICATIONS:other-works:END -->
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-gold" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <polyline points="4 17 10 11 4 5" />
+                                <line x1="12" x2="20" y1="19" y2="19" />
+                            </svg>
+                        </span>
+                        Software &amp; Observations
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <!-- AUTO-PUBLICATIONS:software:START -->
+                        <li style="margin-bottom: 1.5rem;">
+                            POR, E. H., LAGINJA, I., STEIGER, S., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2026).<br />
+                            <em>spacetelescope/catkit2: v0.7.0.</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Zenodo, Research protocol or
+                                technique.</span><br />
+                            <a href="https://doi.org/10.5281/zenodo.20843325" target="_blank"
+                                class="button small icon solid fa-code" style="margin-top: 0.5rem;">View work</a>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            BIRTWHISTLE, P., PETTARIN, E., GREEN, D. W. E., [...], <strong>DELAYE, L.</strong>, et al.
+                            (2026).<br />
+                            <em>Comet C/2026 m3 (master).</em><br />
+                            <span style="font-size: 0.85rem; opacity: 0.7;">Minor Planet Electronic Circulars, Research
+                                tool.</span><br />
+                            <a href="https://doi.org/10.48377/MPEC/2026-N90" target="_blank"
+                                class="button small icon solid fa-external-link-alt" style="margin-top: 0.5rem;">View
+                                work</a>
+                        </li>
+                        <!-- AUTO-PUBLICATIONS:software:END -->
+                    </ul>
+                </section>
+            </article>
+
+            <article id="teaching">
+                <h2 class="major">Teaching &amp; Outreach</h2>
+
+                <p>Alongside my PhD, I teach physics and astronomy at Paris Observatory and take part in science
+                    outreach events.</p>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-purple" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                                <path d="M22 10v6" />
+                                <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                            </svg>
+                        </span>
+                        Teaching Qualification
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <li style="margin-bottom: 1.25rem;">
+                            <strong>Agrégation in Physics (Physics option)</strong> <span
+                                style="font-size: 0.85rem; opacity: 0.7;">(2024)</span><br />
+                            <em>Université Paris-Saclay &amp; ENS Paris-Saclay</em><br />
+                            <span style="font-size: 0.92rem; opacity: 0.9;">French national competitive teaching
+                                examination in Physics and Chemistry, completed alongside a Master's degree in Physics
+                                Education (M2).</span>
+                        </li>
+                        <li style="margin-bottom: 1rem;">
+                            <strong>High School Teaching Internships</strong><br />
+                            <span style="font-size: 0.92rem; opacity: 0.9;">Lycée Louis Blaringhem, Béthune (May 2023)
+                                &amp; Lycée Polyvalent la Saulaie, Saint-Marcellin (January 2022).</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-blue" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <line x1="3" x2="21" y1="22" y2="22" />
+                                <line x1="6" x2="6" y1="18" y2="11" />
+                                <line x1="10" x2="10" y1="18" y2="11" />
+                                <line x1="14" x2="14" y1="18" y2="11" />
+                                <line x1="18" x2="18" y1="18" y2="11" />
+                                <polygon points="12 2 20 7 4 7" />
+                            </svg>
+                        </span>
+                        Higher Education
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Doctoral Teaching Mission (64 h/year)</strong> <span
+                                style="font-size: 0.85rem; opacity: 0.7;">(2025–2028)</span><br />
+                            <em>Observatoire de Paris - PSL</em>
+                            <ul style="margin-top: 0.5rem; margin-bottom: 0; font-size: 0.92rem; opacity: 0.9;">
+                                <li>Optics and astronomical observation labs (CPES undergraduate program).</li>
+                                <li>Observing weeks at the <strong>Observatoire de Haute-Provence (OHP, CNRS)</strong>:
+                                    one week for DU-ECU (Paris Observatory astronomy diploma) students and one week for
+                                    high-school teachers.</li>
+                                <li>Solar physics labs and cosmology tutorials for the DU-ECU program.</li>
+                            </ul>
+                        </li>
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Oral Examiner</strong> <span
+                                style="font-size: 0.85rem; opacity: 0.7;">(2024–2025)</span><br />
+                            <em>Lycée Marcelin Berthelot, Saint-Maur-des-Fossés</em><br />
+                            <span style="font-size: 0.92rem; opacity: 0.9;">Weekly Physics oral examinations (2 h/week)
+                                for 2nd-year <em>Classes Préparatoires aux Grandes Écoles</em> (PC), preparing students
+                                for national competitive exams.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section style="margin-bottom: 2rem;">
+                    <h3 class="section-heading">
+                        <span class="section-icon badge-orange" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3" />
+                                <circle cx="19" cy="5" r="2" />
+                                <circle cx="5" cy="19" r="2" />
+                                <path d="M10.4 21.9a10 10 0 0 0 9.941-15.416" />
+                                <path d="M13.5 2.1a10 10 0 0 0-9.841 15.416" />
+                            </svg>
+                        </span>
+                        Science Outreach
+                    </h3>
+
+                    <ul
+                        style="list-style-type: none; padding-left: 1rem; border-left: 2px solid rgba(255,255,255,0.22);">
+                        <li style="margin-bottom: 1.5rem;">
+                            <strong>Festival d'Astronomie de Fleurance</strong> <span
+                                style="font-size: 0.85rem; opacity: 0.7;">(2026, Fleurance, France)</span><br />
+                            <em>The Roman Space Telescope: preparing for the first image of another Earth (in
+                                French).</em><br />
+                            <a href="Slides/Diapo_fleurance.pdf" target="_blank"
+                                class="button small icon solid fa-desktop" style="margin-top: 0.5rem;">View
+                                presentation</a>
+                        </li>
+                        <li style="margin-bottom: 1rem;">
+                            <strong>Fête de la Science, Observatoire de Paris</strong> <span
+                                style="font-size: 0.85rem; opacity: 0.7;">(since 2025)</span><br />
+                            <span style="font-size: 0.92rem; opacity: 0.9;">Outreach activities and guided tours of the
+                                historic domes of Paris Observatory.</span>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article id="contact">
+                <h2 class="major">Contact</h2>
+                <p>
+                    To contact me :<br />
+                    <strong>Email :</strong> <a href="mailto:lukas.delaye@obspm.fr">lukas.delaye@obspm.fr</a>
+                </p>
+                <ul class="icons">
+                    <li>
+                        <a href="mailto:lukas.delaye@obspm.fr" class="icon solid fa-envelope">
+                            <span class="label">Email</span>
+                        </a>
+                    </li>
+                    <li style="margin-bottom: 1rem;">
+                        <strong>Fête de la Science — Observatoire de Paris</strong> <span
+                            style="font-size: 0.85rem; opacity: 0.7;">(2025 – 2028)</span><br />
+                        <span style="font-size: 0.92rem; opacity: 0.9;">Supervision of public outreach activities
+                            and guided tours of the historic domes of Paris Observatory.</span>
+                    </li>
+                </ul>
+                </section>
+            </article>
+
+            <article id="contact">
+                <h2 class="major">Contact</h2>
+                <p>
+                    To contact me :<br />
+                    <strong>Email :</strong> <a href="mailto:lukas.delaye@obspm.fr">lukas.delaye@obspm.fr</a>
+                </p>
+                <ul class="icons">
+                    <li>
+                        <a href="mailto:lukas.delaye@obspm.fr" class="icon solid fa-envelope">
+                            <span class="label">Email</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/lukas-delaye-1b19111a9" class="icon brands fa-linkedin-in">
+                            <span class="label">LinkedIn</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Lukasdly" class="icon brands fa-github">
+                            <span class="label">GitHub</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://orcid.org/0009-0003-6339-4510" class="icon brands fa-orcid">
+                            <span class="label">ORCID</span>
+                        </a>
+                    </li>
+                </ul>
+            </article>
 
         </div>
 
-        <footer id="footer">
-            <p class="copyright">
-                &copy; Lukas Delaye. Design: <a href="https://html5up.net">HTML5 UP</a>.<br />
-                Credit: <a href="https://science.nasa.gov/mission/roman-space-telescope/" target="_blank" rel="noopener noreferrer">NASA, Caltech/IPAC, STScI</a> (Roman Space Telescope — Abell 3128)
-            </p>
-        </footer>
+    </div>
 
-        <div id="bg"></div>
+    <footer id="footer">
+        <p class="copyright">
+            &copy; Lukas Delaye. Design: <a href="https://html5up.net">HTML5 UP</a>.<br />
+            Credit: <a href="https://science.nasa.gov/mission/roman-space-telescope/" target="_blank"
+                rel="noopener noreferrer">NASA, Caltech/IPAC, STScI</a> (Roman Space Telescope — Abell 3128)
+        </p>
+    </footer>
 
-        <script src="assets/js/jquery.min.js"></script>
-        <script src="assets/js/browser.min.js"></script>
-        <script src="assets/js/breakpoints.min.js"></script>
-        <script src="assets/js/util.js"></script>
-        <script src="assets/js/main.js"></script>
-        
-    </body>
+    <div id="bg"></div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
 </html>
