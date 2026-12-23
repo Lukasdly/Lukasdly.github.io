@@ -1413,6 +1413,11 @@ body.is-preload #bg:before {
 	line-height: 5.5rem;
 	border: solid 1px #ffffff;
 	border-radius: 100%;
+	background-color: rgba(12, 14, 18, 0.5);
+	-webkit-backdrop-filter: blur(8px);
+	backdrop-filter: blur(8px);
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+	text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
 }
 
 #header .logo .icon:before {
@@ -1424,6 +1429,14 @@ body.is-preload #bg:before {
 	border-color: #ffffff;
 	border-top-width: 1px;
 	border-bottom-width: 1px;
+	border-left: 1px solid rgba(255, 255, 255, 0.18);
+	border-right: 1px solid rgba(255, 255, 255, 0.18);
+	border-radius: 4px;
+	background-color: rgba(12, 14, 18, 0.55);
+	-webkit-backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+	text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
 	max-width: 100%;
 }
 
@@ -1462,6 +1475,11 @@ body.is-preload #bg:before {
 	padding-left: 0;
 	border: solid 1px #ffffff;
 	border-radius: 4px;
+	background-color: rgba(12, 14, 18, 0.55);
+	-webkit-backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+	overflow: hidden;
 }
 
 #header nav ul li {
@@ -1483,10 +1501,11 @@ body.is-preload #bg:before {
 	letter-spacing: 0.2rem;
 	font-size: 0.8rem;
 	border-bottom: 0;
+	text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
 }
 
 #header nav ul li a:hover {
-	background-color: rgba(255, 255, 255, 0.075);
+	background-color: rgba(255, 255, 255, 0.14);
 }
 
 #header nav ul li a:active {
@@ -1760,9 +1779,10 @@ body.is-preload #header .content .inner {
 #footer .copyright {
 	letter-spacing: 0.2rem;
 	font-size: 0.6rem;
-	opacity: 0.75;
+	opacity: 0.85;
 	margin-bottom: 0;
 	text-transform: uppercase;
+	text-shadow: 0 1px 8px rgba(0, 0, 0, 0.95);
 }
 
 body.is-article-visible #footer {
