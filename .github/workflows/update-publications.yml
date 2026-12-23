@@ -43,7 +43,7 @@ jobs:
           if ! gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number' | grep -q .; then
             gh pr create \
               --title "Update publications from ORCID & HAL" \
-              --body "Automated update of \`#research\` in \`index.html\` (priority: **arXiv → HAL → Official Open Access**)." \
+              --body "Automated update of \`#publications\` in \`index.html\` (priority: **arXiv → HAL → Official Open Access**)." \
               --base main \
               --head "$BRANCH"
           fi

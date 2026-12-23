@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synchronize the #research section of index.html from ORCID, HAL, and OpenAlex.
+"""Synchronize the #publications section of index.html from ORCID, HAL, and OpenAlex.
 
 Link priority:
 1. arXiv (https://arxiv.org/abs/<id>)
